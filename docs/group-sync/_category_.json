@@ -1,0 +1,8 @@
+{
+  "label": "Group Sync",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn how to synchronize your groups with the server using the Group Sync feature."
+  }
+}

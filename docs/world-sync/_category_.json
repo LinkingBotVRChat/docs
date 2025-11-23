@@ -1,0 +1,8 @@
+{
+  "label": "World Sync",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn how to synchronize your world with the server using the World Sync feature."
+  }
+}
